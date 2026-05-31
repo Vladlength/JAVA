@@ -1,0 +1,3 @@
+package by.bsuir.edu.common.model;
+import java.io.Serializable;
+public enum Role implements Serializable { ADMIN, TEACHER, STUDENT }
